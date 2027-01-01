@@ -9,6 +9,7 @@
 <div class="affil-line"><img src="images/block-i.png" alt="Illinois LAS Block I" class="dept-icon"><span><a href="https://las.illinois.edu">College of Liberal Arts and Sciences</a>, University of Illinois Urbana-Champaign</span></div>
 <hr style="border: 0; border-top: 1px solid #ccc; margin: 0.5rem 0;">
 <div class="affil-line"><img src="images/argonne-icon.png" alt="Argonne National Laboratory" class="dept-icon"><span>Joint Appointment, <a href="https://www.anl.gov/evs">Environmental Sciences Division</a>, Argonne National Laboratory</span></div>
+<div class="affil-line"><span>Affiliate, <a href="https://lemann.illinois.edu/">Lemann Center for Brazilian Studies</a>, University of Illinois Urbana-Champaign</span></div>
 </div>
 </div>
 
